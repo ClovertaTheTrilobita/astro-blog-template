@@ -2,13 +2,13 @@
 title: "About Me, and This Blog"
 ---
 
-Hi, Nice to meet you.
+There's No Such Thing as a "Transition Period" in Life.
 
-This is the third blog I made, and I have to admit that AI nowadays develops at a shocking speed.
+Whether you are axiously looking for a job or busily studying for a degree, if you take this period as "hang in there and it will pass" or "waiting for these days to end", you will never start "living".
 
-GPT6.1 finishd the work of developing an Astro blog that used to occupie me for a week in 17 minutes. Adding the time of adjustment, it spent me like 2 hours in general.
+The "right now" you are experiencing is never a "transition period" in any case, they are a part of your life itself. Apart from facing all those difficulties, you really can, for example, take some time for a refreshing walk, or have a nice chat with your friends. Right now, you can enjoy yourself, to do something you like.
 
-The only things I did is to gave him 7 pictures I designed on canva.com and some hundred words documentation.
+You can, starting right now, enjoy living.
 
 ## About This Blog
 
